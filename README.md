@@ -4,9 +4,7 @@ A lightweight, responsive QR code generator. Create QR codes for web links in yo
 
 ## QR code
 
-![QR code](assets/qr-code.png)
-
-The QR image is included in this repository at `assets/qr-code.png`.
+![QR code](assets/UI.png)
 
 ## Run locally
 
